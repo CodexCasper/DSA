@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/CodexCasper/DSA/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/CodexCasper/DSA/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/CodexCasper/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/CodexCasper/DSA/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/CodexCasper/DSA/tree/main/2558-take-gifts-from-the-richest-pile/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/CodexCasper/DSA/tree/main/0881-boats-to-save-people/) | Medium |
 | [1642-furthest-building-you-can-reach](https://github.com/CodexCasper/DSA/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/CodexCasper/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/CodexCasper/DSA/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -548,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1642-furthest-building-you-can-reach](https://github.com/CodexCasper/DSA/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 | [1834-single-threaded-cpu](https://github.com/CodexCasper/DSA/tree/main/1834-single-threaded-cpu/) | Medium |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/CodexCasper/DSA/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/CodexCasper/DSA/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/CodexCasper/DSA/tree/main/2558-take-gifts-from-the-richest-pile/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
