@@ -12,6 +12,7 @@
 class Solution {
 public:
     bool isCompleteTree(TreeNode* root) {
+        //TC:O(n) , SC:O(w) width coz level order
         queue<TreeNode*> q;
         q.push(root);
 
