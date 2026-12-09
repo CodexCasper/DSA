@@ -506,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0460-lfu-cache](https://github.com/CodexCasper/DSA/tree/main/0460-lfu-cache/) | Hard |
 | [0703-kth-largest-element-in-a-stream](https://github.com/CodexCasper/DSA/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0901-online-stock-span](https://github.com/CodexCasper/DSA/tree/main/0901-online-stock-span/) | Medium |
+| [1845-seat-reservation-manager](https://github.com/CodexCasper/DSA/tree/main/1845-seat-reservation-manager/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -563,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1642-furthest-building-you-can-reach](https://github.com/CodexCasper/DSA/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 | [1705-maximum-number-of-eaten-apples](https://github.com/CodexCasper/DSA/tree/main/1705-maximum-number-of-eaten-apples/) | Medium |
 | [1834-single-threaded-cpu](https://github.com/CodexCasper/DSA/tree/main/1834-single-threaded-cpu/) | Medium |
+| [1845-seat-reservation-manager](https://github.com/CodexCasper/DSA/tree/main/1845-seat-reservation-manager/) | Medium |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/CodexCasper/DSA/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/CodexCasper/DSA/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/CodexCasper/DSA/tree/main/2558-take-gifts-from-the-richest-pile/) | Easy |
