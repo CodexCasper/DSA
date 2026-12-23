@@ -1,27 +1,26 @@
 class Solution {
 public:
-void dfs(vector<vector<int>>& isConnected, int city , vector<bool>& vis) {
-    int n = isConnected.size();
-    vis[city] = true;
-    for(int nextCity = 0 ; nextCity < n ; nextCity++) {
-        if(isConnected[city][nextCity] == 1 &&
-           !vis[nextCity]) {
-
-            dfs(isConnected , nextCity , vis);
-           }
+void dfs(vector<vector<int>>& arr , vector<bool>& vis , int node , int n){
+    vis[node] = true;
+    for(int i = 0 ; i < n; i++) {
+        int nextcity = arr[node][i];
+        if(nextcity == 1 && !vis[i]){
+            dfs(arr, vis ,i , n);
+        }
     }
 }
     int findCircleNum(vector<vector<int>>& isConnected) {
         int n = isConnected.size();
 
-        int province = 0;
         vector<bool> vis(n , false);
-        for(int city = 0 ; city < n ; city++) {
-            if(!vis[city]) {
-                province++;
-                dfs(isConnected , city , vis);
+        int provinces = 0;
+        for(int i = 0 ; i < n ; i++){
+
+            if(!vis[i]){
+                provinces++;
+                dfs(isConnected , vis , i , n);
             }
         }
-        return province;
+        return provinces;
     }
 };
