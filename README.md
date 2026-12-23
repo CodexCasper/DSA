@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/CodexCasper/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/CodexCasper/DSA/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/CodexCasper/DSA/tree/main/2558-take-gifts-from-the-richest-pile/) | Easy |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/CodexCasper/DSA/tree/main/2570-merge-two-2d-arrays-by-summing-values/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2287-rearrange-characters-to-make-target-string](https://github.com/CodexCasper/DSA/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2336-smallest-number-in-infinite-set](https://github.com/CodexCasper/DSA/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/CodexCasper/DSA/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/CodexCasper/DSA/tree/main/2570-merge-two-2d-arrays-by-summing-values/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/CodexCasper/DSA/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/CodexCasper/DSA/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/CodexCasper/DSA/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/CodexCasper/DSA/tree/main/2570-merge-two-2d-arrays-by-summing-values/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
