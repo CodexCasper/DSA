@@ -1,24 +1,23 @@
 class Solution {
 public:
-bool dfs(vector<vector<int>>& edges,vector<bool> &vis, int source, int destination){
-    if(source == destination) return true;
+bool dfs(vector<vector<int>> &adj , int n , int src , int dest ,  vector<bool> &vis){
 
-    vis[source] = true;
-    for(int i = 0 ; i < edges[source].size() ; i++){
-        int neigh = edges[source][i];
-
-        if(!vis[neigh]){
-
-            if(dfs(edges ,vis, neigh , destination)) return true;
+    if(src == dest) return true;
+    vis[src] = true;
+    for(int i = 0 ; i < adj[src].size() ; i++){
+        int neigh = adj[src][i];
+        
+        if(!vis[neigh]) {
+            if(dfs(adj , n , neigh , dest , vis)) return true;
         }
     }
     return false;
 }
     bool validPath(int n, vector<vector<int>>& edges, int source, int destination) {
-        //TC:O(V + E) , SC:O(V + E)
         vector<vector<int>> adj(n);
+        
+        //[[1,2] , [0,2] , [0,1]]
         for(int i = 0 ; i < edges.size() ; i++){
-
             int src = edges[i][0];
             int dest = edges[i][1];
 
@@ -26,7 +25,6 @@ bool dfs(vector<vector<int>>& edges,vector<bool> &vis, int source, int destinati
             adj[dest].push_back(src);
         }
         vector<bool> vis(n , false);
-
-        return dfs(adj , vis , source , destination);
+        return dfs(adj , n , source ,destination , vis);
     }
 };
