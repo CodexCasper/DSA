@@ -10,44 +10,45 @@ bool valid(int row , int col , int n , int m){
 }
     int maxDistance(vector<vector<int>>& grid) {
         int n = grid.size();
+        queue<pair<int,int>>q;
 
-        queue<pair<int,int>> q;
         for(int i = 0 ; i < n ; i++){
             for(int j = 0 ; j < n ; j++){
 
                 if(grid[i][j] == 1){
-                    q.push({i,j});
+                    q.push({i , j});
                 }
             }
         }
+        
         if(q.empty() || q.size() == n * n) return -1;
 
-        int distance = -1;
-        while(!q.empty()){
-
+        int len = -1;
+        while(!q.empty()) {
+            len++;
             int s = q.size();
-            distance++;
 
             while(s--){
-                auto node = q.front();
+
+                pair<int,int> node = q.front();
                 q.pop();
 
                 int row = node.first;
                 int col = node.second;
 
                 for(int k = 0 ; k < 4 ; k++){
-                    int newrow = row + dr[k];
-                    int newcol = col + dc[k];
+                   int newrow = row + dr[k];
+                   int newcol = col + dc[k];
 
-                    if(valid(newrow, newcol , n , n) &&
-                       grid[newrow][newcol] == 0){
+                   if(valid(newrow , newcol , n , n) &&
+                      grid[newrow][newcol] == 0){
 
+                        q.push({newrow , newcol});
                         grid[newrow][newcol] = 1;
-                        q.push({newrow, newcol});
-                       }
-                }
+                   }
             }
+          }
         }
-        return distance;
+        return len;
     }
 };
