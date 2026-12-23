@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/CodexCasper/DSA/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/CodexCasper/DSA/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/CodexCasper/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/CodexCasper/DSA/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/CodexCasper/DSA/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/CodexCasper/DSA/tree/main/1481-least-number-of-unique-integers-after-k-removals/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/CodexCasper/DSA/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/CodexCasper/DSA/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/CodexCasper/DSA/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2336-smallest-number-in-infinite-set](https://github.com/CodexCasper/DSA/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/CodexCasper/DSA/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/CodexCasper/DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/CodexCasper/DSA/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/CodexCasper/DSA/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/CodexCasper/DSA/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/CodexCasper/DSA/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/CodexCasper/DSA/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 ## Two Pointers
@@ -650,6 +653,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/CodexCasper/DSA/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/CodexCasper/DSA/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/CodexCasper/DSA/tree/main/1481-least-number-of-unique-integers-after-k-removals/) | Medium |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/CodexCasper/DSA/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/CodexCasper/DSA/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 ## Quickselect
 | Problem Name | Difficulty |
