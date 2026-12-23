@@ -4,40 +4,37 @@ vector<int> dr = {-1 , 1 , 0 , 0};
 vector<int> dc = {0 , 0 , -1 , 1};
 
 bool valid(int row , int col , int n , int m){
-    if(row < 0 || col < 0 || row >= n || col >= m){
-        return false;
-    }
+    if(row < 0 || col < 0 || row >= n || col >= m) return false;
     return true;
 }
-void dfs(vector<vector<int>>& image, int row, int col, int color,int originalcolor,vector<vector<int>>& result,vector<vector<bool>>& vis){
-//tC:O(n * m)
-///SC:O(n * m)
+void dfs(vector<vector<int>>& image, int row, int col, int color , int originalcolor , vector<vector<int>>& result , vector<vector<bool>>&vis){
+
     vis[row][col] = true;
     result[row][col] = color;
-    int n = image.size();
-    int m = image[0].size();
+
+    int m = image.size();
+    int n = image[0].size();
     for(int k = 0 ; k < 4 ; k++){
         int newrow = row + dr[k];
         int newcol = col + dc[k];
 
-        if(valid(newrow , newcol , n , m) &&
-        image[newrow][newcol] == originalcolor &&
-        !vis[newrow][newcol] ){
-            dfs(image , newrow, newcol , color,originalcolor,result , vis);
+        if(valid(newrow , newcol , m , n) && image[newrow][newcol] ==       originalcolor && !vis[newrow][newcol]) {
+
+            dfs(image , newrow , newcol , color , originalcolor , result , vis);
         }
     }
 }
     vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
-        int n = image.size();
-        int m = image[0].size();
-        vector<vector<int>> result = image;
-        vector<vector<bool>> vis(n , vector<bool>(m , false));
-        int originalcolor = image[sr][sc];
-        if(image[sr][sc] == color) 
-            return image;
+        int m = image.size();
+        int n = image[0].size();
 
-                if(!vis[sr][sc]) {
-                    dfs(image , sr , sc ,color, originalcolor, result , vis);
+        vector<vector<int>> result = image;
+        vector<vector<bool>> vis(m , vector<bool>(n , false));
+                int originalcolor = image[sr][sc];
+
+                if(originalcolor == color) return result;
+                if(!vis[sr][sc]){
+                    dfs(image , sr , sc , color , originalcolor , result , vis);
                 }
         return result;
     }
