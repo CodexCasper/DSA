@@ -1,23 +1,23 @@
 class Solution {
 public:
-void dfs(vector<vector<int>>& rooms , vector<bool> &vis , int node){
-    //TC:O(v + e) , SC:O(v)
+// vis: 0      1      3   
+//      true   true   true
+void dfs(vector<vector<int>>& rooms ,int node, vector<bool>& vis , int n){
     vis[node] = true;
 
     for(int i = 0 ; i < rooms[node].size() ; i++){
-        int key = rooms[node][i];
+        int neigh = rooms[node][i];
 
-        if(!vis[key]){
-            dfs(rooms , vis , key);
+        if(!vis[neigh]){
+            dfs(rooms , neigh , vis , n);
         }
     }
 }
     bool canVisitAllRooms(vector<vector<int>>& rooms) {
         int n = rooms.size();
-        vector<bool> vis(n , false);
+        vector<bool> vis(n ,false);
 
-        dfs(rooms , vis , 0);
-
+        dfs(rooms , 0 , vis , n);
         for(int i = 0 ; i < n ; i++){
             if(!vis[i]) return false;
         }
