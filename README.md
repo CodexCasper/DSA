@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1905-count-sub-islands](https://github.com/CodexCasper/DSA/tree/main/1905-count-sub-islands/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/CodexCasper/DSA/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/CodexCasper/DSA/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
+| [2090-k-radius-subarray-averages](https://github.com/CodexCasper/DSA/tree/main/2090-k-radius-subarray-averages/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/CodexCasper/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/CodexCasper/DSA/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/CodexCasper/DSA/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/CodexCasper/DSA/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/CodexCasper/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/CodexCasper/DSA/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2090-k-radius-subarray-averages](https://github.com/CodexCasper/DSA/tree/main/2090-k-radius-subarray-averages/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
