@@ -10,12 +10,6 @@
  */
 class Solution {
 public:
-//TC:O(n) , SC:O(1)
-// 1 2 3 4 5
-// s
-// f
-//   s f
-//      s  f
     ListNode* middleNode(ListNode* head) {
         ListNode* slow = head;
         ListNode* fast = head;
