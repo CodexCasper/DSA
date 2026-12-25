@@ -1,19 +1,17 @@
 class Solution {
 public:
     vector<int> sortArrayByParityII(vector<int>& nums) {
-        //TC:O(n) , SC:(1)
-        int i = 0 , j = 1;
         int n = nums.size();
-
+        
+        int i = 0 , j = 1;
         while(i < n && j < n){
-
-            while(i < n && nums[i] % 2 == 0){
+            if(i < n && nums[i] % 2 == 0) {
                 i += 2;
             }
-            while(j < n && nums[j] % 2 == 1){
+            else if(j < n && nums[j] % 2 == 1){
                 j += 2;
             }
-            if(i < n && j < n){
+            else {
                 swap(nums[i] , nums[j]);
             }
         }
