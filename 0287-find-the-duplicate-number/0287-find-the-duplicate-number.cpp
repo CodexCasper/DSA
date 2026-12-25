@@ -1,14 +1,28 @@
 class Solution {
 public:
-//TC:O(n) , SC:O(n)
     int findDuplicate(vector<int>& nums) {
-        unordered_map<int,int> hash;
+        /*TC:O(n) , SC:O(n)
+        unordered_map<int,int>mpp;
+        for(int num : nums){
+            if(mpp.find(num) != mpp.end()) return num;
 
-        for(int num: nums){
-            if(hash.find(num) != hash.end()) return num;
-
-            hash[num] = 1;
+            mpp[num] = 1;
         }
         return -1;
+        */
+        int slow = nums[0]; //1;
+        int fast = nums[0]; //1;
+
+        do{
+            slow = nums[slow]; //3
+            fast = nums[nums[fast]]; //3 2
+        }while(slow != fast);
+            slow = nums[0];
+
+            while(slow != fast){
+                slow = nums[slow];
+                fast = nums[fast];
+            }
+        return slow;
     }
 };
