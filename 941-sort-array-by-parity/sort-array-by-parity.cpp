@@ -1,14 +1,17 @@
 class Solution {
 public:
     vector<int> sortArrayByParity(vector<int>& nums) {
-        //TC:O(n) , SC:O(1)
-        int left = 0;
+        int i = 0 , j = 0;
 
-        for(int right = 0 ; right < nums.size() ; right++){
-            if(nums[right] % 2 == 1) continue;
-            else if(nums[right] % 2 == 0){
-                swap(nums[left] , nums[right]);
-                left++;
+        int n = nums.size();
+        while(j < n){
+            if(nums[j] % 2 == 1) {
+                j++;
+            }
+            else if(nums[j] % 2 == 0) {
+                swap(nums[i] , nums[j]);
+                i++;
+                j++;
             }
         }
         return nums;
