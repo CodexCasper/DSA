@@ -1,35 +1,38 @@
 class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
-       /* //TC:O(n*n) , SC:O(1) won't work bcoz of size of n
+        /*
         int n = nums.size();
-        int cnt = 0;
+        int count = 0;
         for(int i = 0 ; i < n ; i++){
             int sum = 0;
             for(int j = i ; j < n ; j++){
                 sum += nums[j];
+                
                 if(sum == k){
-                    cnt++;
+                    count++;
                 }
             }
         }
-        return cnt;
+        return count;
         */
-        ///TC:O(n) , SC:O(n)
-        unordered_map<int, int> mpp;
+        int n = nums.size();
+
+        int prefixsum = 0 , count = 0;
+        unordered_map<int,int> mpp;
+
         mpp[0] = 1;
 
-        int sum = 0;
-        int cnt = 0;
-        for(int x : nums){
-            sum += x;
+        for(int i = 0 ; i < n ; i++){
 
-            if(mpp.find(sum - k) != mpp.end()){
-                cnt += mpp[sum-k];
+            prefixsum += nums[i];
+
+            int remaining = prefixsum - k;
+            if(mpp.find(remaining) != mpp.end()){
+                count += mpp[remaining];
             }
-
-            mpp[sum]++;
+            mpp[prefixsum]++;
         }
-        return cnt;
+        return count;
     }
 };
