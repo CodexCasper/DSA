@@ -1,9 +1,9 @@
 class Solution {
 public:
     int maxSubArray(vector<int>& nums) {
-        //tC:O(n) in worst case we will traverse till the end , SC:O(1) no extra space used
+        int n = nums.size();
         int bestending = nums[0] , ans = nums[0];
-        for(int i = 1 ; i < nums.size() ; i++){
+        for(int i = 1; i < n ; i++){
             int choice1 = bestending + nums[i];
             int choice2 = nums[i];
 
