@@ -16,17 +16,14 @@ ListNode* head;
     }
     
     int getRandom() {
-        int count = 0;
-        int ans = 0;
         ListNode* curr = head;
 
+        int ans = 0;
+        int count = 0;
         while(curr != nullptr){
-
             count++;
+            if(rand() % count == 0) ans = curr->val;
 
-            if(rand() % count == 0){
-                ans = curr->val;
-            }
             curr = curr->next;
         }
         return ans;
