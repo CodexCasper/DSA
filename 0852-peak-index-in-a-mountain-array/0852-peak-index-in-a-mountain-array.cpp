@@ -1,18 +1,14 @@
 class Solution {
 public:
     int peakIndexInMountainArray(vector<int>& arr) {
-        //tC:O(log n) , SC:O(1)
-        
-        int low = 0 , high = arr.size() - 1;
-
+        int n = arr.size();
+        int low = 0 , high = n -1;
         while(low < high){
-            int mid = (low + high) / 2;
-
-            if(arr[mid] < arr[mid + 1]){
+            int mid = (low+ high) / 2;
+            if(arr[mid] < arr[mid+1]){
                 low = mid + 1;
             }
-            else if(arr[mid] > arr[mid + 1]){
-                
+            else{
                 high = mid;
             }
         }
