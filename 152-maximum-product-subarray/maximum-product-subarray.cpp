@@ -1,7 +1,6 @@
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {
-        //TC:O(n) , SC:O(1)
         int maxending = nums[0];
         int minending = nums[0];
         int ans = nums[0];
@@ -10,9 +9,10 @@ public:
             int choice2 = minending * nums[i];
             int choice3 = maxending * nums[i];
 
-            maxending = max(choice1 , max(choice2,choice3));
-            minending = min(choice1, min(choice2,choice3));
-            ans = max(ans,max(minending,maxending));
+            maxending = max(choice1 , max(choice2 , choice3));
+            minending = min(choice1 , min(choice2,choice3));
+
+            ans = max(ans , max(maxending , minending));
         }
         return ans;
     }
